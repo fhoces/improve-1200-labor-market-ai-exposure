@@ -1,0 +1,37 @@
+variable	reading	gap_variance	gap_score	n	coefficient	r2	women	women_se	log_salary	log_salary_se
+salary	A_MEAN, broad code first, then major	0.0073	0.135	778	0.0608	0.2356	-0.0744	0.0728	-0.0543	0.0311
+salary	A_MEAN, filled with the major occupation (main)	0.0073	0.158	778	0.0603	0.2351	-0.0713	0.0728	-0.0493	0.0312
+salary	A_MEAN, filled with the plain mean of the matched occupations of the major group	0.0073	0.158	778	0.0602	0.2351	-0.0711	0.0728	-0.0492	0.0312
+salary	A_MEAN, filled with the median of the matched occupations of the major group	0.0073	0.158	778	0.0604	0.2352	-0.0719	0.0728	-0.0504	0.0312
+salary	A_MEAN, not filled	0.0121	0.163	760	0.0651	0.2427	-0.0667	0.0734	-0.0538	0.0312
+salary	H_MEAN, not filled	0.0174	0.202	710	0.0694	0.2521	-0.1158	0.0786	-0.0723	0.0338
+salary	A_MEDIAN, filled with the major occupation	0.0402	0.222	778	0.0634	0.239	-0.0774	0.0715	-0.0924	0.0365
+salary	A_MEDIAN, filled with the plain mean of the matched occupations of the major group	0.0402	0.222	778	0.0633	0.239	-0.0793	0.0717	-0.0922	0.0365
+salary	A_MEDIAN, filled with the median of the matched occupations of the major group	0.0402	0.222	778	0.0632	0.2389	-0.0765	0.0715	-0.0913	0.0365
+salary	A_MEDIAN, not filled	0.0217	0.222	744	0.0701	0.2491	-0.0856	0.0749	-0.1015	0.037
+salary	A_MEDIAN, broad code first, then major	0.029	0.262	778	0.0633	0.2396	-0.0821	0.0718	-0.0946	0.0359
+salary	H_MEAN, filled with the plain mean of the matched occupations of the major group	0.0088	0.597	778	0.0606	0.2359	-0.0711	0.0721	-0.0595	0.0328
+salary	H_MEAN, broad code first, then major	0.006	0.597	778	0.0612	0.2365	-0.0757	0.0723	-0.0647	0.0326
+salary	H_MEAN, filled with the major occupation	0.0068	0.609	778	0.0608	0.236	-0.0727	0.0722	-0.0609	0.0328
+salary	H_MEAN, filled with the median of the matched occupations of the major group	0.0068	0.609	778	0.0608	0.236	-0.0722	0.0722	-0.0611	0.0328
+women	the same, shares rounded to 0.1 percent as in the BLS table	0.0039	0.042	778	0.0615	0.2355	-0.1159	0.0976	-0.0461	0.0304
+women	cps2024, minimum 50000, only one-to-one Census codes, rest filled	0.0055	0.046	778	0.0617	0.2358	-0.124	0.097	-0.0465	0.0304
+women	cps2024, minimum 50000, only SOC codes written out in the Census list, rest filled	0.0059	0.057	778	0.0615	0.2355	-0.1159	0.0975	-0.0461	0.0304
+women	cps2024, minimum 75000, only one-to-one Census codes, rest filled	0.0084	0.1	778	0.0614	0.2354	-0.1156	0.1037	-0.0462	0.0305
+women	cps2025, minimum 50000, only one-to-one Census codes, rest filled	0.0305	0.137	778	0.0611	0.235	-0.0903	0.0967	-0.0457	0.0305
+women	cps2025, minimum 75000, only one-to-one Census codes, rest filled	0.0298	0.17	778	0.0625	0.2377	-0.1931	0.1029	-0.0494	0.0304
+women	cps2025, minimum 75000, filled with the major occupation	0.0446	0.4	778	0.0608	0.2371	-0.1338	0.0777	-0.0567	0.0314
+women	cps2024, minimum 75000, filled with the major occupation	0.0239	0.402	778	0.0609	0.2363	-0.1172	0.079	-0.0546	0.0314
+women	cps2025, minimum 50000, filled with the major occupation	0.0402	0.431	778	0.0606	0.2354	-0.084	0.0728	-0.0534	0.0319
+women	cps2024, minimum 50000, filled with the major occupation	0.0279	0.454	778	0.0603	0.2351	-0.0722	0.0728	-0.0494	0.0312
+women	cps2024, minimum 0, only one-to-one Census codes, rest filled	0.0291	0.494	778	0.0595	0.2341	-0.0058	0.0787	-0.0418	0.0308
+women	cps2025, minimum 0, only one-to-one Census codes, rest filled	0.0408	0.509	778	0.059	0.2341	0.0132	0.0802	-0.0403	0.0308
+women	cps2024, minimum 50000, filled with the plain mean of the group	0.0473	0.627	778	0.0606	0.2355	-0.0877	0.0746	-0.0517	0.0314
+women	cps2025, minimum 50000, filled with the plain mean of the group	0.0464	0.636	778	0.0608	0.2358	-0.0964	0.0748	-0.0554	0.032
+women	cps2024, minimum 75000, filled with the plain mean of the group	0.047	0.698	778	0.0611	0.2362	-0.1181	0.0815	-0.0552	0.0316
+women	cps2025, minimum 75000, filled with the plain mean of the group	0.0466	0.715	778	0.0607	0.2364	-0.1204	0.0803	-0.0554	0.0316
+women	cps2025, minimum 0, filled with the plain mean of the group	0.0648	0.779	778	0.0593	0.2341	0.0052	0.0615	-0.0403	0.0324
+women	major occupation share for all	0.0453	0.804	778	0.0594	0.2341	0.1509	0.0599	-0.0413	0.0301
+women	cps2025, minimum 0, filled with the major occupation	0.0661	0.851	778	0.0591	0.2341	0.0103	0.0612	-0.0394	0.0323
+women	cps2024, minimum 0, filled with the major occupation	0.0565	0.871	778	0.0594	0.2341	-0.0024	0.0618	-0.0418	0.0322
+women	cps2024, minimum 0, filled with the plain mean of the group	0.0564	0.886	778	0.0596	0.2341	-0.0072	0.0621	-0.0427	0.0323

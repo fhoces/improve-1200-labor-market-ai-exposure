@@ -1,0 +1,8 @@
+AIOE | codes with several products 16 | largest difference from the authors: sum 1.3e-15, mean 1.41 | codes with no product 28 | the authors have [0.0] there, and a score exists for a linked 2010 code in 28
+genaiexp_estz_total | codes with several products 16 | largest difference from the authors: sum 4.4e-16, mean 0.62 | codes with no product 28 | the authors have [0.0] there, and a score exists for a linked 2010 code in 28
+genaiexp_estz_core | codes with several products 16 | largest difference from the authors: sum 6.7e-16, mean 0.61 | codes with no product 28 | the authors have [0.0] there, and a score exists for a linked 2010 code in 28
+of 778 occupations: 24 are linked to several 2010 codes; 16 of them get a sum of several products; 28 have zero on the three measures
+added up: 15-1243 15-1255 15-1299 25-4022 27-3023 29-2099 35-3023 39-1013 45-3031 47-5032 47-5044 49-9099 51-9124 51-9161 51-9162 53-4022
+zero: 11-2032 11-2033 11-3013 11-9072 13-1082 13-2022 13-2051 13-2054 15-1252 17-3028 19-3039 19-4044 25-3031 29-1212 29-1214 29-1242 29-1243 29-2036 29-2042 29-2043 29-2072 29-9021 33-9094 39-1014 41-3091 53-3051 53-3053 53-3054
+mean variance: added up 1.03, all others 0.22; median 0.52 and 0.15
+share of women shuffled at random, 1000 times: coefficient 0.0573 to 0.0612, median 0.0594, within 4 percent of 0.0617 in 77 percent

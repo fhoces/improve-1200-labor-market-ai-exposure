@@ -1,0 +1,16 @@
+choice	options	chosen	why	place in the paper
+Eloundou measures, eight-digit to six-digit	mean; weighted mean	plain mean	gives the authors' later file exactly (798 of 798)	Appendix, Measures
+Tomlinson score file	first release of August 2025; revised file of December 2025	first release	gives the authors' later file exactly (773 of 773 codes shared); the revised file does not (326 of 773)	Appendix, Measures
+Tomlinson broad codes	same value; equal split	equal split among the detailed codes	gives the other 15 codes of the authors' later file exactly	not stated
+O*NET releases for the ability similarity	many	25.0 (SOC 2010) and 25.1 (SOC 2018)	the last and first release on each code system, as in Goldschlag and Eckhardt; gives the authors' later file exactly	Appendix, Measures
+several 2010 codes into one 2018 code	sum; mean; similarity-weighted mean	sum of similarity times value	the only one of the three that gives the authors' later file; the page says only that the similarity scales the score	Appendix, Measures
+occupation with no O*NET ability data under its new code	missing; zero	zero	as in the authors' later file; not stated on the page	not stated
+Tomlinson codes outside the SOC 2018 list	drop; share out	dropped (21-1018, 25-2052, 25-9045, 51-2028, 53-1047)	as in the authors' later file, which has none of the five	not stated
+sample for z-scores and weights	779 before the drop; 778 after	779	gives Table A2 and the z-scores of the workbook	Appendix, Method
+variance divisor	n; n minus 1	n minus 1	gives the workbook	not stated
+dropped occupation	name not given	largest leverage in the fit without controls: 15-1253, software quality assurance analysts and testers	the page says an outlier with significant leverage; the result is the one occupation missing from the workbook	Appendix, Method
+women share: source and year	CPS 2024; CPS 2025; ACS	CPS basic monthly files, twelve months of 2024	the page says the CPS; year of the salary data	Data Preparation
+women share: occupation match	every SOC code under a Census code; only one-to-one codes	every SOC code under the Census code	keeps the most data; fixed before the estimate. The diagnostics point to the other reading for the authors	not stated
+women share: minimum size	none; 50,000 employed	50,000, then the major occupation	our choice. The page says some cells are missing; BLS does not show values in its annual table when the base is under 50,000 (Table 11, annual averages 2024)	Data Preparation
+salary	mean; median; annual; hourly	annual mean, exact detailed code, else the major occupation	the page says mean salary and the fill rule	Data Preparation
+standard errors	classical; robust	classical	not stated; the printed 0.0088 agrees with classical (0.0086) and not with robust (0.0194)	not stated

@@ -1,0 +1,9 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/*/
+improved/out/measures.csv
+improved/out/controls.csv
+improved/out/tier*_occupations.csv
+improved/out/employed_by_occ_sex_*.csv
+improved/out/variants/
