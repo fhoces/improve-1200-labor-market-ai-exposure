@@ -4,6 +4,8 @@ The Budget Lab at Yale, 19 February 2026.
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 29 December 2026: 6 of 6.** The census project's match rule changed that day to within 10 percent of the printed number, with no rounding condition; see the note of that date at the end of the report. 29 December 2026: level 4 to 6, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
+
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written from the page
 by the census project, that goes from public files to the study's main regression (how much more six measures of exposure to AI disagree on the
 more exposed occupations). It gives 0.0603 against the published 0.0617. Everything is in `improved/`. It holds none of the authors' materials

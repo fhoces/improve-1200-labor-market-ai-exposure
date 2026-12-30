@@ -6,7 +6,7 @@
 | Authors | Martha Gimbel, Joshua Kendall and Ryan Kulsakdinun (The Budget Lab at Yale), 2026 |
 | Version used | Web page of 19 February 2026, https://budgetlab.yale.edu/research/labor-market-ai-exposure-what-do-we-know, with its workbook marked "Updated" |
 | Census score before | 3 of 6: code not published (a workbook of data and results is posted) |
-| Census score after | 4 of 6: the chain runs from public source files, and the main number is close but does not round to the published one, which the census asks for here (section 4); marks "our code", "crosswalk rule read off a later file of the authors" |
+| Census score after | 6 of 6 since 29 December 2026 (matches, from raw data), under the match rule of that date: within 10 percent of the printed number (note of 29 December 2026 below). Before: 4 of 6: the chain runs from public source files, and the main number is close but does not round to the published one, which the census asks for here (section 4); marks "our code", "crosswalk rule read off a later file of the authors" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 5.10 dollars at API list prices: 3.12 for the searches, the code and its checks and 1.98 for the second check and this repository |
@@ -74,3 +74,9 @@ Python 3.11 with pandas, numpy, statsmodels and openpyxl (`pip install -r requir
 
 ## 9. Files
 `improved/`: `code/`, `run_all.sh`, `README.md`, `inputs/SOURCES.tsv` (addresses and hashes) and `out/` (results, checks, choices, sensitivities, diagnostics, second check). The files by occupation are not included, because they hold the scores of other authors: the scripts write them. The authors' workbook is on their page.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. This report was written under the earlier rule (within 4 percent, and in some cases rounding to the printed digits). Nothing in the code or the outputs changed. 0.0603 against 0.0617 is 2.3 percent below: a match. A known wrong version, with the share of women by occupation shuffled at random, also falls within 10 percent (and within 4 percent in 77 runs of 100). The project lead chose that a known wrong version inside the threshold does not make a match a miss; it is said beside the result, as here. The chain runs from raw public files: 6 of 6.
+
+29 December 2026: level 4 to 6, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
