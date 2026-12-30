@@ -5,14 +5,14 @@
 | Study | Labor Market AI Exposure: What Do We Know? |
 | Authors | Martha Gimbel, Joshua Kendall and Ryan Kulsakdinun (The Budget Lab at Yale), 2026 |
 | Version used | Web page of 19 February 2026, https://budgetlab.yale.edu/research/labor-market-ai-exposure-what-do-we-know, with its workbook marked "Updated" |
-| Census score before | 4 of 7: code not published (a workbook of data and results is posted) |
-| Census score after | 5 of 7: the chain runs from public source files, and the main number is close but does not round to the published one, which the census asks for here (section 4); marks "our code", "crosswalk rule read off a later file of the authors" |
+| Census score before | 3 of 6: code not published (a workbook of data and results is posted) |
+| Census score after | 4 of 6: the chain runs from public source files, and the main number is close but does not round to the published one, which the census asks for here (section 4); marks "our code", "crosswalk rule read off a later file of the authors" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 5.10 dollars at API list prices: 3.12 for the searches, the code and its checks and 1.98 for the second check and this repository |
 
 ## 1. Summary
-The authors posted their results and no code, and one variable of the main regression (the share of women by occupation) was not published. This work adds code for the whole chain, from the six measures' own files to the regression. The main coefficient comes out at 0.0603 against 0.0617 published, 2.2 percent lower. That is inside the 4 percent rule set before the estimate, but that rule would also pass a version known to be wrong. In that case the census asks that the result round to the printed number, and it does not. So it counts as a miss: level 5 of 7.
+The authors posted their results and no code, and one variable of the main regression (the share of women by occupation) was not published. This work adds code for the whole chain, from the six measures' own files to the regression. The main coefficient comes out at 0.0603 against 0.0617 published, 2.2 percent lower. That is inside the 4 percent rule set before the estimate, but that rule would also pass a version known to be wrong. In that case the census asks that the result round to the printed number, and it does not. So it counts as a miss: level 4 of 6.
 
 ## 2. What the authors published
 - The page and a workbook with the z-scores, the combined score, the variance and the regression tables. No code.
@@ -45,7 +45,7 @@ The first five checks below pass partly by construction. The way to carry scores
 
 How much the match proves. The steps up to the score and the variance are exact. The controls are not the authors' variables to the digit. The rule is not empty: without salary (0.0568), without major occupation (0.0584) or without any control (0.0547) the number fails it.
 
-The rule says almost nothing about the share of women. With that variable left out the coefficient is 0.0594, which also passes. With its values shuffled at random among the occupations, 1,000 times, it passes 77 times in 100 (`out/second_check.txt`). The census has a stricter rule for such a case: when the band also passes a version known to be wrong, the result must round to the printed number. It was applied after the result was known, and 0.0603 does not round to 0.0617. So the level is 5, not 7. The closeness still supports the main coefficient. It does not show that the share of women is right, and the two checks on that variable in the table say that it is not the authors' variable.
+The rule says almost nothing about the share of women. With that variable left out the coefficient is 0.0594, which also passes. With its values shuffled at random among the occupations, 1,000 times, it passes 77 times in 100 (`out/second_check.txt`). The census has a stricter rule for such a case: when the band also passes a version known to be wrong, the result must round to the printed number. It was applied after the result was known, and 0.0603 does not round to 0.0617. So the level is 4, not 6. The closeness still supports the main coefficient. It does not show that the share of women is right, and the two checks on that variable in the table say that it is not the authors' variable.
 
 A test made after the main number was known asked which reading of the share of women comes closest to the authors' Figure 4. Of the 21 readings tried, the three closest use the CPS of 2024, the 50,000 minimum, and an occupation's own share only when its Census code stands for that occupation alone (or, in two of them, when the Census list writes the occupation's code out in full). Every other occupation gets the share of its major group. These three give a main coefficient between 0.0615 and 0.0617, and close to -0.12 for women. This may be what the authors did. It was picked with their results in view, so it is not a result of this work: **the result is 0.0603**. All readings are in `out/diagnostics.tsv`.
 
